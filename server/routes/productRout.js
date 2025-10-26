@@ -1,0 +1,10 @@
+const express = require("express")
+const router = express.Router()
+const productController = require("../controlers/productsController")
+const verify = require("../middleware/vrtfyjwt")
+router.post("/addProduct", productController.addProduct)
+router.get("/getAllProduct", productController.getAllProduct)
+router.put("/updateProduct/:id", productController.updateProduct)
+router.delete("/deletProduct/:id",productController.deletProduct) 
+router.get("/getOneProduct/:id",productController.getOneProduct)
+module.exports = router
